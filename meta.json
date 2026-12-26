@@ -1,0 +1,36 @@
+{
+  "generatedAt": "2026-12-26T13:16:10.333Z",
+  "window": {
+    "from": "2026-12-26",
+    "days": 8
+  },
+  "attribution": "Programmdaten: SRG SSR (developer.srgssr.ch)",
+  "srg": {
+    "status": "ok",
+    "fetchedDays": 38,
+    "cachedDays": 39,
+    "failedDays": 0
+  },
+  "livestreams": {
+    "channels": 15,
+    "failedRequests": 1
+  },
+  "replay": {
+    "channels": 3,
+    "programs": 680
+  },
+  "counts": {
+    "events": 42,
+    "bySport": {
+      "football": 0,
+      "icehockey": 42,
+      "motorsport": 0
+    },
+    "manual": 0,
+    "unclassified": 4,
+    "rejected": 0
+  },
+  "warnings": [
+    "The operation was aborted due to timeout"
+  ]
+}
